@@ -10,14 +10,18 @@ Node.js · Express · Django REST Framework · PostgreSQL · MongoDB
 - 💼 Disponible pour des missions freelance et des opportunités professionnelles
 - 📫 Portfolio : [oroumorou.netlify.app](https://oroumorou.netlify.app/)
 
-## Technologies
+## Stacks
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+<img src="stacks.svg" alt="Stacks backend : Node.js, Django REST Framework, MongoDB, PostgreSQL" width="820">
+
+## Activité
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=oroumourou&theme=tokyonight&hide_border=true&locale=fr" alt="Série de contributions GitHub" height="180">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oroumourou&theme=tokyonight" alt="Détail des contributions GitHub" width="820">
+</p>
 
 ## Projets
 
@@ -44,5 +48,6 @@ Application de location de logements. L'API couvre les annonces et les demandes 
 - 📧 E-mail : [oroumourouborgui@gmail.com](mailto:oroumourouborgui@gmail.com)
 - 🌐 Portfolio : [oroumorou.netlify.app](https://oroumorou.netlify.app/)
 - 💬 WhatsApp : [+229 01 45 96 32 85](https://wa.me/2290145963285)
+- 💼 LinkedIn : à ajouter
 
 > Les projets présentés sont des travaux de développement, pas des services en production.
